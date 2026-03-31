@@ -52,10 +52,8 @@ function App() {
         >
           {/* Logo Badge */}
           <motion.div variants={itemVariants} className="logo-badge">
-            <div className="logo-icon">
-              <ShoppingBag size={20} color="#fff" />
-            </div>
-            <span className="logo-text">Grab<span className="gradient-text">Here</span></span>
+            <img src="/logo_favicon.png" alt="GrabHere Logo" className="logo-full-img" />
+            <span className="logo-brand-text">Grab<span className="brand-accent">Here</span></span>
           </motion.div>
 
           {/* Headline */}
